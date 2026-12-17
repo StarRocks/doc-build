@@ -41,7 +41,7 @@ const isDefaultLocale = (process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en') === 'en'
 //
 // lastVersion is served unprefixed at /docs/...; every other included version is
 // served at /docs/<version>/... .
-const lastVersion = isVersioningDisabled ? 'current' : '4.1';
+const lastVersion = isVersioningDisabled ? 'current' : '4.2';
 
 const includedVersions = (() => {
   if (isVersioningDisabled) {
