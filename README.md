@@ -41,8 +41,13 @@ the per-version label and banner map. You do not edit a parallel list.
    edit, and it matters — `lastVersion` is served unprefixed at `/docs/`, it
    drives the `Latest-` label, and the sitemap tiering derives from it.
    `scripts/check-sitemap-markdown-coverage.js` fails the build if you forget.
-3. If the "Stable" release moves, update `STABLE_VERSION` in
-   `docusaurus.config.js`. Labels are otherwise generated.
+> Note
+>
+> We no longer label a version as Stable
+
+~~3. If the "Stable" release moves, update `STABLE_VERSION` in~~
+   ~~`docusaurus.config.js`. Labels are otherwise generated.~~
+
 4. Nothing to do for release notes: each version's docs publish
    `release_notes/release-X.Y.md` for their own version (cli.js filters the
    rest), and the `/releasenotes/` redirects in `docusaurus.config.js` derive
