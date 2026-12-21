@@ -109,7 +109,6 @@ const introductionRedirects = [lastVersion, ...archivedVersions]
 // frozen versions out of site search. The `User-Agent: Algolia Crawler /
 // Allow: /` group in static/robots.txt is what keeps them indexed despite
 // `Disallow: /docs/3.*/`.
-const STABLE_VERSION = '3.5';
 const frozenVersionSet = new Set(frozenVersions);
 const versionsConfig = Object.fromEntries(
   includedVersions.map((v) => [
