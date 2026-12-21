@@ -115,7 +115,7 @@ const versionsConfig = Object.fromEntries(
     v,
     {
       label:
-        v === lastVersion ? `Latest-${v}` : v === STABLE_VERSION ? `Stable-${v}` : v,
+        v === lastVersion ? `Latest-${v}` : v,
       banner: frozenVersionSet.has(v) ? 'unmaintained' : 'none',
     },
   ]),
